@@ -65,4 +65,4 @@ Other interested parties:
 | B14 | | | | |
 | B15 | | | | |
 
-Each of these things needs to be a function – button or screen within the app. Each needs to be documented for the contractor.
+Each of these things needs to be a function – button or screen within the app. Each needs to be documented
