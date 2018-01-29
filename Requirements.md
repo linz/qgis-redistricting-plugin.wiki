@@ -26,4 +26,25 @@ Other interested parties:
 # Business
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
-
+| B1 | | Visualisation multiple layers | | |
+| B2 | | Contextual information | | |
+| B3 | | Associate/categorisation or a meshblock to an electorate | | |
+| B4 | | Split/Nudge meshblocks | | |
+| B5 | | Naming/Numbering of electorates | | |
+| B6 | | Each meshblock can only belong to one electorate | | |
+| B7 | | Ability to Split/Nudge meshblocks to put them into separate electorates | | |
+| B8 | | Utilise the spatial interface to move meshblocks from one electorate to another – process to change this and discover the effect on population counts – Source and Target electorates | | |
+| B9 | | Scenario Management – functionality to save a scenario, create new scenarios and go back top previous scenarios – branching, creating, saving, active scenario, going back to select a different one. At least ten scenarios? (Check number from last time) | | |
+| B10 | | North Island, South Island and Maori electorates – should we treat each separately? Need to make maps of all NZ etc. later | | |
+| B11 | | Pick target and source electorate for selected meshblocks, send all of them at once, and knowing which electorate is which | | |
+| B12 | | Undo facility – multiple levels of undo | | |
+| B13 | | Tests to be run – check areas are contiguous (a few aren’t) | | |
+| B14 | | Outputs of scenarios – output the boundaries with names, pre-populate with Current Name and Proposed Name if they are changed | | |
+| B15 | | Produce mini-maps output for SG reports showing where boundary was and where it’s going to | | |
+| B16 | | Variation / chloropleth maps to show changes in population | | |
+| B17 | | Possibly need to identify changed areas – overlay old electorates with new electorates, show where change has occurred | | |
+| B18 | | Possibility for mapping of objections… | | |
+| B19 | | | | |
+| B20 | | | | |
+| B21 | | | | |
+| B22 | | | | |
