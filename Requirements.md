@@ -52,10 +52,10 @@ Other interested parties:
 | B2 | | Send scenario to API, return data | | |
 | B3 | | Move meshblocks from one electorate to another (most important/basic) | | |
 | B4 | | Create a new scenario based on a previous scenario (Scenario 1 = current boundaries) | | |
-| B5 | | Generate electorate boundaries from scenarios (dissolve etc) o	This should be linked to the electorates table so we can produce maps from it showing the data – particularly useful for the web mapping| | |
-| B6 | | Export the data o	Third-party contract for creating media maps – pass data to Corelogic/Critchlow/whoever o	Export to web mapping – same data | | |
-| B7 | | Building maps – various different types (not for contract: one-off GIS exercises): ^m * Provisional boundaries report maps ^m * Thematic mapping – chloropleth / etc (some of them based on provisional boundaries) ^m * Overview maps | | |
-| B8 | | Scenario consists of: o	Table of meshblocks and which electorate they are assigned with scenario numbers (columns S1, S2 etc) o	Table of electorates with populations, percentages, projections etc. | | |
+| B5 | | Generate electorate boundaries from scenarios (dissolve etc) <ul><li>This should be linked to the electorates table so we can produce maps from it showing the data – particularly useful for the web mapping</li></ul> | | |
+| B6 | | Export the data <ul><li>Third-party contract for creating media maps – pass data to Corelogic/Critchlow/whoever</li><li>Export to web mapping – same data</li></ul> | | |
+| B7 | | Building maps – various different types (not for contract: one-off GIS exercises): <ul><li>Provisional boundaries report maps</li><li>Thematic mapping – chloropleth / etc (some of them based on provisional boundaries)</li><li>Overview maps</li></ul> | | |
+| B8 | | Scenario consists of: <ul><li>Table of meshblocks and which electorate they are assigned with scenario numbers (columns S1, S2 etc)</li><li>Table of electorates with populations, percentages, projections etc.</li></ul> | | |
 | B9 | | Recalculating on the fly populations of electorates when meshblocks are moved from one to the other – assuming that the initial recalculation is based on simple addition and subtraction of the changes rather than recalculating the whole electorate populations | | |
 | B10 | | Optimise speed – particularly of opening scenarios, if you’re looking up the same tables they don’t need to be closed and re-opened. Closing a scenario and opening another should involve movement of the boundaries AND the assigned meshblocks for each electorate. Changes to a scenario only need to involve assigned meshblocks. (Need to write this better) | | |
 | B11 | | Process for replacing meshbock pattern and updating all the scenarios at the same time (Roger question?)
