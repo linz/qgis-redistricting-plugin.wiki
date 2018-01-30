@@ -9,19 +9,18 @@ Other interested parties:
 # Functional
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
-| F1 | Multi-Window functionality | Multiple maps at same time different scales different info… Purpose of each? | Able to see multiple windows at different scales showing different layers and the effects of each change in context | H |
-| F2 | API Interaction | Interaction with Stats API for population statistics | API data can be transferred on the fly to recalculate population statistics | H |
-| F3 | | When shift population from one electorate to another, must show populations of affected electorates, and percentages | | |
-| F4 | | Send scenario through API to Stats | | |
-| F5 | | Take API data and store it | | |
-| F6 | | Store latest total electorate population and the projections for these, these will be updated when updated API data is available – can be done on the fly if connected to the API | | |
-| F7 | | Not depend on API – need for offline access and recalculation when required | | |
-| F8 | | Must be a way to tell visually which electorate a meshblock is in | | |
-| F9 | | Must be a way to dissolve the meshblocks and create the polygon of the electorate, also dissolve the offshore areas out | | |
-| F10 | | Ability to tag which meshblocks are “offshore” so we don’t try to use zero-population ones – use Stats categorisation if there is one (legal ones need complete electorate, final and consultation maps need it, but other maps don’t) | | |
-| F11 | | Basic layer control – scale management and override / off/on easily | | |
-| F12 | | Legend on-screen | | |
-| F13 | | Contextual information including layer sets (TA data etc) | | |
+| F1 | Multi-Window functionality | Application requires multiple map windows showing different map scales and layers at the same time on the same screen | Able to see the effects of changes made in one window immediately in another in context | H |
+| F2 | API Interaction | Application passes scenario information to the API developed by Statistics NZ as per the 2018 Census - Electoral API Interface Design Document, and accepts recalculated population statistics | Interaction with API endpopints working as expected | H |
+| F3 | Population and percentage display | When re-categorising meshblocks from one electorate to another, populations and percentages of both electorates should be recalculated and displayed immediately | Population/percentage display on map works as expected | H |
+| F4 | Local data storage | Application must have the ability to store the scenario data with population stats calculated and returned by the API, for offline working | Working offline works as expected | M |
+| F5 | Population projection | Application needs to store latest electorate populations as well as projections for populations, to work with the best available data | Can work with projected population statistics on the basis of boundary changes that are made in scenarios | H |
+| F6 | Offline working | Application must not depend on the API and must have the ability to work independently of network access | Can run without network access and perform all tasks except API interaction | M |
+| F7 | Visualisation of meshblock categorisations | Application must have a way to tell visually which electorate a meshblock is in (this MAY be based on a standard colour scheme to be pre-determined) | Can distinguish which meshblocks are in which electorates visually, e.g. by colour and clearly defined boundaries | H |
+| F8 | Output electorate boundaries | Application must have a way to dissolve the electorate boundaries to create a polygonised dataset of electorates with populations and percentages, as well as dissolving out the offshore areas that have no populations | Electorate boundaries created from the application on the basis of meshblock boundaries | H |
+| F9 | Layer control | Application must have basic layer control – scale management and override, switch layers off and on, switch labelling off and on, etc | Layer control implemented | H |
+| F10 | Legend | Application must show a legend on-screen, and be able to customise it automatically based on which layers are currently on/off | Legend implemented | M |
+| F11 | Contextual information | Application must be able to display contextual information / layers as required to perform decision making | Multiple layers of contextual information can be displayed on each map window and switched on and off by the user | H |
+| F12 | Security | Application must be capable of working through a secure connection to transmit and receive data via the Statistics NZ API, transport integration will be secured to TLS1.2 standard, mutual authentication will apply with IP whitelisting (if possible) | Application works through a secure connection possibly with a VPN to a whitelisted IP address | H |
 
 # Non-Functional
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
@@ -44,6 +43,7 @@ Other interested parties:
 | NF16 | | Variation / chloropleth maps to show changes in population | | |
 | NF17 | | Possibly need to identify changed areas – overlay old electorates with new electorates, show where change has occurred | | |
 | NF18 | | Possibility for mapping of objections… | | |
+| F9 | Offshore meshblocks | Application must contain the ability to tag which meshblocks are “offshore” so we don’t try to use zero-population ones | | |
 
 # Business
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
