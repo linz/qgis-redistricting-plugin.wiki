@@ -58,7 +58,7 @@ Each of these things could be a function – button or screen within the app. Ea
 
 
 # Prioritisation scale
-<ul>M - Mandatory requirement. The product is not acceptable unless these requirements are satisfied</ul>
-<ul>HP - High Priority requirement. The product is acceptable without it, but with constraints that may mean other requirements are not able to be met, and workarounds would need to be found.</ul>
-<ul>D - Desirable requirement. Would enhance the product, but the product is not unacceptable if absent. Implement unless the cost is too high or the timeframe can not be met.</ul>
-<ul>O - Optional requirement. Product functions that may or may not be worthwhile</ul>
+<ul><b>M</b> - Mandatory requirement. The product is not acceptable unless these requirements are satisfied</ul>
+<ul><b>HP</b> - High Priority requirement. The product is acceptable without it, but with constraints that may mean other requirements are not able to be met, and workarounds would need to be found.</ul>
+<ul><b>D</b> - Desirable requirement. Would enhance the product, but the product is not unacceptable if absent. Implement unless the cost is too high or the timeframe can not be met.</ul>
+<ul><b>O</b> - Optional requirement. Product functions that may or may not be worthwhile</ul>
