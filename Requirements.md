@@ -1,39 +1,31 @@
 To be reviewed by:
-- Senior Electoral Advisor (Greg Byrom
-- Deputy SG (Anselm Haanen)
+- Senior Electoral Advisor (Greg Byrom)
+- Deputy Surveyor General (Anselm Haanen)
 
 Other interested parties:
-- Developer (Nyall Dawson / North Road?)
+- Developer consultant / contract (Nyall Dawson / North Road?)
 - RepComm chair (Natalie McNaught)
 
 # Functional
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
-| F1 | Multi-Window functionality | Application requires multiple map windows showing different map scales and layers at the same time on the same screen | Able to see the effects of changes made in one window immediately in another in context | M |
-| F2 | API Interaction | Application passes scenario information to the API developed by Statistics NZ as per the 2018 Census - Electoral API Interface Design Document, and accepts recalculated population statistics | Interaction with API endpopints working as expected | M |
-| F3 | Population and percentage display | When re-categorising meshblocks from one electorate to another, populations and percentages of both electorates should be recalculated and displayed immediately | Population/percentage display on map works as expected | M |
-| F4 | Local data storage | Application must have the ability to store the scenario data with population stats calculated and returned by the API, for offline working | Working offline works as expected | HP |
-| F5 | Population projection | Application needs to store latest electorate populations as well as projections for populations, to work with the best available data | Can work with projected population statistics on the basis of boundary changes that are made in scenarios | M |
-| F6 | Offline working | Application must not depend on the API and must have the ability to work independently of network access | Can run without network access and perform all tasks except API interaction | HP |
-| F7 | Visualisation of meshblock categorisations | Application must have a way to tell visually which electorate a meshblock is in (this MAY be based on a standard colour scheme to be pre-determined) | Can distinguish which meshblocks are in which electorates visually, e.g. by colour and clearly defined boundaries | M |
-| F8 | Output electorate boundaries | Application must have a way to dissolve the electorate boundaries to create a polygonised dataset of electorates with populations and percentages, as well as dissolving out the offshore areas that have no populations | Electorate boundaries created from the application on the basis of meshblock boundaries | M |
-| F9 | Layer control | Application must have basic layer control – scale management and override, switch layers off and on, switch labelling off and on, etc | Layer control implemented | M |
-| F10 | Legend | Application must show a legend on-screen, and be able to customise it automatically based on which layers are currently on/off | Legend implemented | HP |
-| F11 | Contextual information | Application must be able to display contextual information / layers as required to perform decision making | Multiple layers of contextual information can be displayed on each map window and switched on and off by the user | M |
-| F12 | Security | Application must be capable of working through a secure connection to transmit and receive data via the Statistics NZ API, transport integration will be secured to TLS1.2 standard, mutual authentication will apply with IP whitelisting (if possible) | Application works through a secure connection possibly with a VPN to a whitelisted IP address | M |
+| Business | Scenario Management | Application must have functionality to save an electoral scenario, create new scenarios, and go back to previous scenarios – branching, creating, saving, noting which is the currently active scenario. At least 30 scenarios to be catered for | Scenario management works as expected with the ability to switch between them as required| M |
+| Functional | Multi-Window functionality | Application requires multiple map windows showing different map scales and layers at the same time on the same screen | Able to see the effects of changes made in one window immediately in another in context | M |
+| Functional | API Interaction | Application passes scenario information to the API developed by Statistics NZ as per the 2018 Census - Electoral API Interface Design Document, and accepts recalculated population statistics | Interaction with API endpopints working as expected | M |
+| Functional | Population and percentage display | When re-categorising meshblocks from one electorate to another, populations and percentages of both electorates should be recalculated and displayed immediately. Each meshblock can only belong to ONE General Electorate (GED) and ONE Maori electorate (MED) | Population/percentage display on map works as expected | M |
+| Business | Local data storage | Application must have the ability to store the scenario data with population stats calculated and returned by the API, for offline working | Working offline works as expected | HP |
+| Business | Population projection | Application needs to store latest electorate populations as well as projections for populations, to work with the best available data | Can work with projected population statistics on the basis of boundary changes that are made in scenarios | M |
+| Business | Offline working | Application must not depend on the API and must have the ability to work independently of network access | Can run without network access and perform all tasks except API interaction | HP |
+| Business | Visualisation of meshblock categorisations | Application must have a way to tell visually which electorate a meshblock is in (this MAY be based on a standard colour scheme to be pre-determined) | Can distinguish which meshblocks are in which electorates visually, e.g. by colour and clearly defined boundaries | M |
+| Functional | Output electorate boundaries | Application must have a way to dissolve the meshblock boundaries (internal to the electorates) to create a polygon dataset of electorates with populations and percentages, as well as dissolving out the offshore areas that have no populations | Electorate boundaries created from the application on the basis of meshblock boundaries | M |
+| Functional | Layer control | Application must have basic layer control – scale management and override, switch layers off and on, switch labelling off and on, etc | Layer control implemented | M |
+| Functional | Legend | Application must show a legend on-screen, and be able to customise it automatically based on which layers are currently on/off | Legend implemented | HP |
+| Functional | Contextual information | Application must be able to display contextual information / layers as required to perform decision making | Multiple layers of contextual information can be displayed on each map window and switched on and off by the user | M |
+| Functional | Security | Application must be capable of working through a secure connection to transmit and receive data via the Statistics NZ API, transport integration will be secured to TLS1.2 standard, mutual authentication will apply with IP whitelisting (if possible) | Application works through a secure connection possibly with a VPN to a whitelisted IP address | M |
 
 # Non-Functional
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
-| NF1 | | Visualisation multiple layers | | |
-| NF2 | | Contextual information | | |
-| NF3 | | Associate/categorisation or a meshblock to an electorate | | |
-| NF4 | | Split/Nudge meshblocks | | |
-| NF5 | | Naming/Numbering of electorates | | |
-| NF6 | | Each meshblock can only belong to one electorate | | |
-| NF7 | | Ability to Split/Nudge meshblocks to put them into separate electorates | | |
-| NF8 | | Utilise the spatial interface to move meshblocks from one electorate to another – process to change this and discover the effect on population counts – Source and Target electorates | | |
-| NF9 | | Scenario Management – functionality to save a scenario, create new scenarios and go back top previous scenarios – branching, creating, saving, active scenario, going back to select a different one. At least ten scenarios? (Check number from last time) | | |
 | NF10 | | North Island, South Island and Maori electorates – should we treat each separately? Need to make maps of all NZ etc. later | | |
 | NF11 | | Pick target and source electorate for selected meshblocks, send all of them at once, and knowing which electorate is which | | |
 | NF12 | | Undo facility – multiple levels of undo | | |
@@ -49,19 +41,22 @@ Other interested parties:
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
 | B1 | Import new meshblock layer | Import meshblock data to replace an older layer at time of update and/or split/nudge of a meshblock | Application can use the new meshblock layer without further configuration | M |
-| B2 | Re-categorise meshblock(s) | Move meshblocks from one electorate to another by mouse click to select one or multiple meshblocks, move on on-screen map window. Also drag boundary of electorate from one side of a meshblock to another to expand/contract electorate | Meshblocks can be re-categorised to a new meshblock by hand easily and populations/percentages recalculated immediately without further intervention by the user | M |
+| B2 | Re-categorise meshblock(s) | Move meshblocks from one electorate to another by mouse click to select one or multiple meshblocks, move on on-screen map window. Also drag boundary of electorate from one side of a meshblock to another to expand/contract electorate. Discover the effect of this on population counts – Source and Target electorates | Meshblocks can be re-categorised to a new meshblock by hand easily and populations/percentages recalculated immediately without further intervention by the user | M |
 | B3 | Create scenario(s) | Create a new scenario based on a previous scenario (Scenario 1 = current boundaries) | Ability to create and save a scenario, with populations and percentages for each electorate | M |
 | B4 | Dissolve meshblock boundaries | Generate electorate boundaries from scenarios <ul><li>This should be linked to the electorates table so we can produce maps from it showing the data</li></ul> | Spatial dissolve to create a new electorate set from the latest meshblock boundaries dataset works as expected | M |
 | B5 | Data export | Export the latest electoral boundary data (Provisional / Proposed / Final boundaries) to: <ul><li>Third-party contractor for creating media maps</li><li>Export the same data to web mapping application</li></ul> | Data export works as expected and data can be imported into a third-party application such as Mapinfo, ArcGIS or a web mapping application | M |
 | B6 | Create scenarios | Application must be able to create and save and return to previous scenarios of electoral boundaries. A scenario consists of: <ul><li>Table of meshblocks and which electorate they are assigned with scenario numbers (columns S1, S2 etc)</li><li>Table of electorates with populations, percentages, projections etc.</li></ul> | Scenarios created/saved is a function of the applicationa nd works as expected | M |
 | B7 | Recalculating populations and percentages | Recalculating on the fly populations of electorates when meshblocks are moved from one electorate to another – assuming that the initial recalculation is based on simple addition and subtraction of the changes rather than recalculating the whole electorate populations | Recalculation of populations happens every time a boundary is moved | M |
 | B8 | Optimise speed | Optimise speed in terms of: <ul><li>Data processing and boundary movement/meshblock re-categorisation </li><li>Population/percentage recalculation speed </li><li>Speed of opening scenarios.</li></ul> This can be achieved by: <ul><li>If you’re looking up the same tables they don’t need to be closed and re-opened. Closing a scenario and opening another should involve movement of the boundaries AND the assigned meshblocks for each electorate. </li><li>Changes to a scenario only need to involve assigned meshblocks.</li></ul> | User satisfaction with the speed of opening/closing scenarios and of meshblock boundary movement between electorates is high. | HP |
+| B9 | Naming/Numbering of electorates | Electorates should be able to be named and numbered from within the application | Data can be entered to name/number electorates so that when a new electorate is created, the numbers can be shifted accordingly and the names updated | M |
+| B10 | New electorate creation | The application must enable the adjustment of boundaries to create one or more new electorates, should these be required, on the basis of increased population in certain areas and the decisions made as to where to move boundaries | New electorates can be created from within the application | M |
 
 
 Each of these things could be a function – button or screen within the app. Each needs to be documented
 
 # Out of Scope
 - Map production for commission reports, templates, and other material
+- Splitting / Nudging of meshblocks - this is to be done by Stats NZ on request from the RC when required on the basis of the boundaries defined by use of the application
 
 
 
