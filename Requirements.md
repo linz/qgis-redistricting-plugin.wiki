@@ -59,3 +59,14 @@ Other interested parties:
 
 
 Each of these things could be a function – button or screen within the app. Each needs to be documented
+
+# Out of Scope
+- Map production for commission reports, templates, and other material
+
+
+
+# Prioritisation scale
+M - Mandatory requirement. The product is not acceptable unless these requirements are satisfied
+HP - High Priority requirement. The product is acceptable without it, but with constraints that may mean other requirements are not able to be met, and workarounds would need to be found.
+D - Desirable requirement. Would enhance the product, but the product is not unacceptable if absent. Implement unless the cost is too high or the timeframe can not be met.
+O - Optional requirement. Product functions that may or may not be worthwhile
