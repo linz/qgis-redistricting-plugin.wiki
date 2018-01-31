@@ -2,25 +2,13 @@ To be reviewed by:
 - Senior Electoral Advisor (Greg Byrom)
 - Deputy Surveyor General (Anselm Haanen)
 
+
 Other interested parties:
 - Developer consultant / contract (Nyall Dawson / North Road?)
 - Representation Commission (RC) chair (Natalie McNaught)
 
-# Functional
-| **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
-| --- | --- | --- | --- | --- |
-| F1 | Multi-Window functionality | Application requires multiple map windows showing different map scales and layers at the same time on the same screen | Able to see the effects of changes made in one window immediately in another in context | M |
-| F2 | API Interaction | Application passes scenario information to the API developed by Statistics NZ as per the [2018 Census - Electoral API Interface Design Document](https://linzone/id:A2863965), and accepts recalculated population statistics | Interaction with API endpopints working as expected | M |
-| F3 | Population and percentage display | When re-categorising meshblocks from one electorate to another, populations and percentages of both electorates should be recalculated and displayed immediately. Each meshblock can only belong to ONE General Electorate (GED) and ONE Maori electorate (MED) | Population/percentage display on map works as expected | M |
-| F4 | Output electorate boundaries | Application must have a way to dissolve the meshblock boundaries (internal to the electorates) to create a polygon dataset of electorates with populations and percentages, as well as dissolving out the offshore areas that have no populations | Electorate boundaries created from the application on the basis of meshblock boundaries | M |
-| F5 | Layer control | Application must have basic layer control – scale management and override, switch layers off and on, switch labelling off and on, etc | Layer control implemented | M |
-| F6 | Legend | Application must show a legend on-screen, and be able to customise it automatically based on which layers are currently on/off | Legend implemented | HP |
-| F7 | Contextual information | Application must be able to display contextual information / layers as required to perform decision making | Multiple layers of contextual information can be displayed on each map window and switched on and off by the user | M |
-| F8 | Security | Application must be capable of working through a secure connection to transmit and receive data via the Statistics NZ API, transport integration will be secured to TLS1.2 standard, mutual authentication will apply with IP whitelisting (if possible) | Application works through a secure connection possibly with a VPN to a whitelisted IP address | M |
-| F9 | Undo facility | Multiple levels of undo | User is able to undo previous operations back to a previously known-good situation without corrupting the scenario | M |
-| F10 | Offshore meshblocks | Application must contain the ability to tag which meshblocks are “offshore” so we don’t try to use zero-population ones | Offshore meshblocks tagged and able to be selected by non-spatial query | HP |
 
-# Business
+# Business requirements
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
 | B1 | Local data storage | Application must have the ability to store the scenario data with population stats calculated and returned by the API, for offline working | Working offline works as expected | HP |
@@ -40,18 +28,32 @@ Other interested parties:
 | B15 | Naming/Numbering of electorates | Electorates should be able to be named and numbered from within the application | Data can be entered to name/number electorates so that when a new electorate is created, the numbers can be shifted accordingly and the names updated | M |
 | B16 | New electorate creation | The application must enable the adjustment of boundaries to create one or more new electorates, should these be required, on the basis of increased population in certain areas and the decisions made as to where to move boundaries | New electorates can be created from within the application | M |
 
+
+# Functional requirements
+| **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
+| --- | --- | --- | --- | --- |
+| F1 | Multi-Window functionality | Application requires multiple map windows showing different map scales and layers at the same time on the same screen | Able to see the effects of changes made in one window immediately in another in context | M |
+| F2 | API Interaction | Application passes scenario information to the API developed by Statistics NZ as per the [2018 Census - Electoral API Interface Design Document](https://linzone/id:A2863965), and accepts recalculated population statistics | Interaction with API endpopints working as expected | M |
+| F3 | Population and percentage display | When re-categorising meshblocks from one electorate to another, populations and percentages of both electorates should be recalculated and displayed immediately. Each meshblock can only belong to ONE General Electorate (GED) and ONE Maori electorate (MED) | Population/percentage display on map works as expected | M |
+| F4 | Output electorate boundaries | Application must have a way to dissolve the meshblock boundaries (internal to the electorates) to create a polygon dataset of electorates with populations and percentages, as well as dissolving out the offshore areas that have no populations | Electorate boundaries created from the application on the basis of meshblock boundaries | M |
+| F5 | Layer control | Application must have basic layer control – scale management and override, switch layers off and on, switch labelling off and on, etc | Layer control implemented | M |
+| F6 | Legend | Application must show a legend on-screen, and be able to customise it automatically based on which layers are currently on/off | Legend implemented | HP |
+| F7 | Contextual information | Application must be able to display contextual information / layers as required to perform decision making | Multiple layers of contextual information can be displayed on each map window and switched on and off by the user | M |
+| F8 | Security | Application must be capable of working through a secure connection to transmit and receive data via the Statistics NZ API, transport integration will be secured to TLS1.2 standard, mutual authentication will apply with IP whitelisting (if possible) | Application works through a secure connection possibly with a VPN to a whitelisted IP address | M |
+| F9 | Undo facility | Multiple levels of undo | User is able to undo previous operations back to a previously known-good situation without corrupting the scenario | M |
+| F10 | Offshore meshblocks | Application must contain the ability to tag which meshblocks are “offshore” so we don’t try to use zero-population ones | Offshore meshblocks tagged and able to be selected by non-spatial query | HP |
+
+
 # Notes
 Each of these things could be a function – button or screen within the app. Each needs to be documented in its own right.
 
 
 # Out of Scope of development contract
 - Map production for commission reports, templates, and other material:
-
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
 | NF1 | Electorate mapping | North Island, South Island and Maori electorate maps, as well as national GED electorate map | Electorate maps able to be produced | O |
 | NF2 | Mini-maps | Produce mini-maps output for Surveyor-General reports showing where the boundary was and where it's going to, for each change from previous electorates | Mini-maps output able to be produced | O |
-
 
 - Splitting / Nudging of meshblocks - this is to be done by Stats NZ on request from the RC when required on the basis of the boundaries defined by use of the application
 
