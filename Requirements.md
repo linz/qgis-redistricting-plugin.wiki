@@ -50,6 +50,7 @@ Each of these things could be a function – button or screen within the app. Ea
 
 # Out of Scope of development contract
 - Map production for commission reports, templates, and other material:
+
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
 | NF1 | Electorate mapping | North Island, South Island and Maori electorate maps, as well as national GED electorate map | Electorate maps able to be produced | O |
