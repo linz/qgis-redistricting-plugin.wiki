@@ -12,7 +12,7 @@ Other interested parties:
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
 | B1 | Electoral Redistricting | Application is to provide electoral redistricting function for the New Zealand Electoral Commission (RC), as required by the Representation Commission, to re-draw electoral boundaries in accordance with the wishes of the RC and on the basis of population statistics by meshblock provided by Statistics New Zealand via an API. The application must allow boundaries of electorates (defined in New Zealand as electoral districts represented by parliamentary seats) to be adjusted and refined multiple times using multiple scenarios on the basis of their populations, allowing for a population quota and a minimal variance from the quota, for each electorate | Electoral redistricting is able to be performed by technical representatives and the Senior Electoral Advisor, at the wishes of the Representation Commission members, both in the office and in Commission meetings and Objections hearings which will be held around New Zealand | M |
-| B2 | Scenario Management | Application must be able to save an electoral boundaries scenario that the commission wishes to work on for later, and go back to previous scenarios (Scenario 1 = current boundaries) – branching, creating, saving the current boundary set as a scenario, updating scenarios, noting which is the currently active scenario. Up to 30 scenarios to be catered for. <ul><li>Outputs of scenarios – output the electorate boundaries with names, pre-populate with Current Name and Proposed Name if they are changed</li></ul>A scenario consists of: <ul><li>Table of meshblocks and which electorate they are assigned with scenario numbers (columns S1, S2 etc)</li><li>Table of electorates with populations, percentages, projections etc.</li></ul> | <ul><li>Ability to create and save a scenario, with populations and percentages for each electorate</li><li>Scenarios created/saved is a function of the application and works as expected</li></ul> | M |
+| B2 | Scenario Management | Application must be able to save an electoral boundaries scenario that the commission wishes to work on for later, and go back to previous scenarios (Scenario 1 = current boundaries) – branching, creating, saving the current boundary set as a scenario with date/time etc., updating scenarios, noting which is the currently active scenario. Up to 30 scenarios to be catered for. <ul><li>Outputs of scenarios – output the electorate boundaries with names, pre-populate with Current Name and Proposed Name if they are changed</li></ul>A scenario consists of: <ul><li>Table of meshblocks and which electorate they are assigned with scenario numbers (columns S1, S2 etc)</li><li>Table of electorates with populations, percentages, projections etc.</li></ul> | <ul><li>Ability to create and save a scenario, with populations and percentages for each electorate</li><li>Scenarios created/saved is a function of the application and works as expected</li></ul> | M |
 | B3 | Population projection | Application needs to store latest electorate populations as well as projections for populations, to work with the best available data | Can work with projected population statistics on the basis of boundary changes that are made in scenarios | M |
 | B4 | Offline working | Application must not depend on the API and must have the ability to work independently of network access | Can run without network access and perform all tasks except API interaction | HP |
 | B5 | Import new meshblock layer | Import meshblock data to replace an older layer at time of update and/or split/nudge of a meshblock | Application can use the new meshblock layer without further configuration | M |
@@ -23,6 +23,7 @@ Other interested parties:
 | B10 | Optimise speed | Optimise speed in terms of: <ul><li>Data processing and boundary movement/meshblock re-categorisation </li><li>Population/percentage recalculation speed </li><li>Speed of opening scenarios.</li><li>QA checks on contiguity of electorates (See F14)</li></ul> | User satisfaction with the speed of opening/closing scenarios and of meshblock boundary movement between electorates is high. | HP |
 | B11 | Naming/Numbering of electorates | Electorates should be able to be named and numbered from within the application | Data can be entered to name/number electorates so that when a new electorate is created, the numbers can be shifted accordingly and the names updated | M |
 | B12 | New electorate creation | The application must enable the adjustment of boundaries to create one or more new electorates, should these be required, on the basis of increased population in certain areas and the decisions made as to where to move boundaries | New electorates can be created from within the application | M |
+| B13 | Audit table | An audit table is required to store the status of any import and export operations and interactions with the Stats API, so that all operations can be tracked. The table should contain the following: <ul><li>The scenario exported</li><li>The names of the files</li><li>The version imported/exported in case multiple processes have been done</li><li>Date/Time of import/export</li></ul> | Audit table able to be generated and used to track all import/export operations | M |
 
 
 # Functional requirements
@@ -41,14 +42,10 @@ Other interested parties:
 | F11 | Undo facility | Multiple levels of undo | User is able to undo previous operations back to a previously known-good situation without corrupting the scenario | M |
 | F12 | Offshore meshblocks | Application must contain the ability to tag which meshblocks are “offshore” so we don’t try to use zero-population ones | Offshore meshblocks tagged and able to be selected by non-spatial query | HP |
 | F13 | Local data storage | Application must have the ability to store the scenario data with population stats calculated and returned by the API, for offline working (See B4) | Working offline works as expected | HP |
-| F14 | Contiguity and sense check | When meshblock boundaries are dissolved leaving behind the electorate boundaries, a check should be run to ensure all electorate boundaries are contiguous - except the ones that are known not to be (list to be provided by Stats NZ) Each meshblock can only belong to ONE General Electorate (GED) and ONE Maori electorate (MED) | Contiguity check is able to identify any electorates that aren't contiguous and should be, or ones that are which shouldn't be | M |
+| F14 | Contiguity and sense check | When meshblock boundaries are dissolved leaving behind the electorate boundaries, a check should be run to ensure all electorate boundaries are contiguous - except the ones that are known not to be (list to be provided by Stats NZ). Each meshblock can only belong to ONE General Electorate (GED) and ONE Maori electorate (MED) | Contiguity check is able to identify any electorates that aren't contiguous and should be, or ones that are which shouldn't be | M |
 | F15 | Data export | Export the latest electoral boundary data (Provisional / Proposed / Final boundaries) to: <ul><li>Third-party contractor for creating media maps</li><li>Export the same data to web mapping application</li></ul> | Data export works as expected and data can be imported into a third-party application such as Mapinfo, ArcGIS or a web mapping application | M |
 | F16 | Data import | Import the latest meshblock set from Stats NZ via API (usually after a split/nudge or other reasons why the meshblock pattern changes - at least one major update is expected during the time the commission is sitting) | Application is able to import and work with a new meshblock pattern replacing the old one seamlessly including the possibly for new or changed meshblocks (requiring recalculation of populations and percentages) | M |
 | F17 | Speed Optimisation for scenarios | Scenario opening speed needs to be as fast as possible. This can be achieved by: <ul><li>If you’re looking up the same tables they don’t need to be closed and re-opened. Closing a scenario and opening another should involve movement of the boundaries AND the assigned meshblocks for each electorate. </li><li>Changes to a scenario only need to involve assigned meshblocks.</li></ul> | Scenarios take minimal time to load (of the order of 20 seconds) | D |
-
-
-# Notes
-Most of these things could be a function – button or screen within the app. Each needs to be documented in its own right.
 
 
 # Out of Scope of development contract
@@ -58,8 +55,25 @@ Most of these things could be a function – button or screen within the app. Ea
 | --- | --- | --- | --- | --- |
 | NF1 | Electorate mapping | North Island, South Island and Maori electorate maps, as well as national GED electorate map | Electorate maps able to be produced | O |
 | NF2 | Mini-maps | Produce mini-maps output for Surveyor-General reports showing where the boundary was and where it's going to, for each change from previous electorates | Mini-maps output able to be produced | O |
+| NF3 | Splits/Nudges | Splitting and Nudging of electorate boundaries which will be done by Statistics NZ at the request fo the RC | Splits/Nudges are able to be imported/exported via a new meshblock pattern as per | M |
 
 - Splitting / Nudging of meshblocks - this is to be done by Stats NZ on request from the RC when required on the basis of the boundaries defined by use of the application
+
+
+# Notes
+Most of these things could be a function – button or screen within the app. Each needs to be documented in its own right.
+
+
+# Assumptions
+<li> The application and all produced mapping will use the current NZTM projection</li>
+<li> Development will be based on QGIS, version to be determined. It is envisioned that QGIS 3.0 will be most suitable for this project to reduce development time, this will depend on its release date</li>
+<li> The data used for development will be based on the data used for the previous RC cycle, and any new data required will be supplied by LINZ</li>
+<li> RC members will not attempt to perform splits/nudges themselves and their requests will be passed back to Stats NZ</li>
+
+
+# Dependencies
+<li> LINZ/Stats NZ to supply a full list of meshblocks that can be excluded from the QA processes</li>
+<li> LINZ/Stats NZ to supply a full list of oceanic meshblocks and their electorates</li>
 
 
 # Prioritisation scale
