@@ -61,7 +61,8 @@ Other interested parties:
 
 
 # Notes
-Most of these things could be a function – button or screen within the app. Each needs to be documented in its own right.
+<li> Most of these things could be a function – button or screen within the app. Each needs to be documented in its own right.</li>
+<li> Some functions here may require no development as they are built-in software functions, these will only need to be exposed to the user interface rather than built from scratch.</li>
 
 
 # Assumptions
