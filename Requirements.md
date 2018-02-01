@@ -8,9 +8,10 @@ Other interested parties:
 - Representation Commission (RC) chair (Natalie McNaught)
 
 # Definitions:
-<li><b> Electorate</b> - a polygon that defines an area represented by a particular parliamentary seat in the New Zealand parliament. NOTE: The word Electorate in New Zealand is used in place of "Electoral District", i.e. it does not mean the people within it. An electorate in NZ is an area, not a population. Electorates are made up of multiple meshblocks and the boundaries of an electorate are defined by the meshblock boundaries - they cannot be separate</li>
-<li><b> Meshblock</b> - an area defined by Statistics NZ within which the population is known (from the latest census).</li>
-<li><b> Scenario</b> - a particular grouping of meshblocks into electorates that the Representation Commission has decided to save for further work, or as a candidate for a provisional, proposed or final set of electorates.</li>
+<li><b> Electorate</b> - a polygon that defines an area represented by a particular parliamentary seat in the New Zealand parliament. NOTE: The word Electorate in New Zealand is used in place of "Electoral District", i.e. it does not mean the people within it. An electorate in NZ is an area, not a population. The boundaries of an electorate are defined by the meshblock boundaries and cannot deviate from these - this application does not define boundaries (the Representation Commission may however request a boundary movement (split/nudge) on the basis of decisions made during the redistricting process).</li>
+<li><b> Meshblock</b> - an area defined by Statistics NZ within which the population is known (from the latest census). An electorate is made up of multiple meshblocks.</li>
+<li><b> Scenario</b> - a particular set of electorates into which meshblocks are categorised, that the Representation Commission has decided to save for further work, or as a candidate for a provisional, proposed or final set of electorates.</li>
+<li><b> Split/Nudge</b> - a request to Statistics NZ to change the boundary of a meshblock, either by splitting an existing meshblock in two (resulting in creation of a new meshblock) or by moving the boundary between one meshblock and another to reduce the size of one and increase the size of the other.</li>
 
 
 # Business requirements
@@ -29,6 +30,7 @@ Other interested parties:
 | B11 | Naming/Numbering of electorates | Electorates should be able to be named and numbered from within the application | Data can be entered to name/number electorates so that when a new electorate is created, the numbers can be shifted accordingly and the names updated | M |
 | B12 | New electorate creation | The application must enable the creation of one or more new electorates, should these be required, on the basis of increased population in certain areas and the decisions made as to where meshblocks should be categorised (this will usually occur as a result of population increase in certain areas since the previous RC cycle) | New electorates can be created from within the application | M |
 | B13 | Audit table | An audit table is required to store the status of any import and export operations and interactions with the Statistics NZ API, so that all operations can be tracked. The table should contain the following: <ul><li>The scenario exported</li><li>The names of the files</li><li>The version imported/exported in case multiple processes have been done</li><li>Date/Time of import/export</li></ul> | Audit table able to be generated and used to track all import/export operations | M |
+| B14 | Track split and nudge requests | Application must enable the storage of meshblocks that the RC wishes to split and/or nudge, and enable the operator to draw on-screen where the split/nudge needs to occur, so this information can be fed back to Statistics NZ via a screenshot or GIS file. Performing the split/nudge is out of scope (See NF3). | Operator is able to draw requests for splits/nudges on-screen and save the results which will be sent to Statistics NZ by secure email. | M |
 
 
 # Functional requirements
