@@ -55,7 +55,7 @@ Other interested parties:
 | --- | --- | --- | --- | --- |
 | NF1 | Electorate mapping | North Island, South Island and Maori electorate maps, as well as national GED electorate map | Electorate maps able to be produced | O |
 | NF2 | Mini-maps | Produce mini-maps output for Surveyor-General reports showing where the boundary was and where it's going to, for each change from previous electorates | Mini-maps output able to be produced | O |
-| NF3 | Splits/Nudges | Splitting and Nudging of electorate boundaries which will be done by Statistics NZ at the request fo the RC | Splits/Nudges are able to be imported/exported via a new meshblock pattern as per | M |
+| NF3 | Splits/Nudges | Splitting and Nudging of electorate boundaries which will be performed by Statistics NZ at the request of the RC | Splits/Nudges are able to be imported/exported via a new meshblock pattern as per | M |
 
 - Splitting / Nudging of meshblocks - this is to be done by Stats NZ on request from the RC when required on the basis of the boundaries defined by use of the application
 
