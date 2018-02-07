@@ -53,12 +53,12 @@ Other interested parties:
 | F8 | Legend | Application must show a legend on-screen, and be able to customise it automatically based on which layers are currently on/off | Legend implemented | HP |
 | F9 | Contextual information | Application must be able to display contextual information / layers as required to support meshblock reclassification decisions and as supplied by LINZ, styled as required (styles to be determined) | Multiple layers of contextual information can be displayed on each map window and switched on and off by the user | M |
 | F10 | Security | Application must be capable of working through a secure connection to transmit and receive data via the Statistics NZ API, transport integration will be secured to TLS1.2 standard, mutual authentication will apply with IP whitelisting (if possible) | Application works through a secure connection possibly with a VPN to a whitelisted IP address | M |
-| F11 | Undo facility | Multiple levels of undo | User is able to undo previous operations back to a previously known-good situation without corrupting the scenario | M |
+| F11 | Undo facility | Multiple levels of undo | User is able to undo previous operations back to a previously known-good situation without corrupting the scenario | HP |
 | F12 | Offshore meshblocks | Application must contain the ability to tag which meshblocks are “offshore” so we don’t try to use zero-population ones | Offshore meshblocks tagged and able to be selected by non-spatial query | HP |
 | F13 | Local data storage | Application must have the ability to store the scenario data with population stats calculated and returned by the API, for offline working (See B14) | Working offline works as expected | HP |
-| F14 | Contiguity and sense check | When meshblock boundaries are dissolved leaving behind the electorates, a check should be run to ensure all electorates are contiguous - except the ones that are known not to be (list to be provided by Statistics NZ). Each meshblock can only belong to ONE General Electorate (GED) and ONE Maori electorate (MED) | Contiguity check is able to identify any electorates that aren't contiguous and should be, or ones that are which shouldn't be | M |
-| F15 | Data export | Export the latest electorates data (Provisional / Proposed / Final electorates) to: <ul><li>Third-party contractor for creating media maps</li><li>Export the same data to web mapping application</li></ul> | Data export works as expected and data can be imported into a third-party application such as Mapinfo, ArcGIS or a web mapping application | M |
-| F16 | Data import | Import the latest meshblock set from Stats NZ via API (usually after a split/nudge or other reasons why the meshblock pattern changes - at least one major update is expected during the time the commission is sitting) | Application is able to import and work with a new meshblock pattern replacing the old one seamlessly including the possibility for new or changed meshblocks (requiring recalculation of populations and percentages) | M |
+| F14 | Contiguity and sense check | When meshblock boundaries are dissolved leaving behind the electorates, a check will be run to ensure all electorates are contiguous - except the ones that are known not to be (list to be provided by Statistics NZ). Each meshblock must only belong to ONE General Electorate (GED) and ONE Maori electorate (MED) | Contiguity check is able to identify any electorates that aren't contiguous and should be, or ones that are which shouldn't be | M |
+| F15 | Data export | Export the specified scenario data (Provisional / Proposed / Final electorates) along with a log of the data exported including all required log details (See B12) | Data export works as expected and data can be imported into a third-party GIS or web mapping application, or portions used for media release | M |
+| F16 | Data import | Import the latest meshblock set from Stats NZ via API (usually after a split/nudge or other reasons why the meshblock pattern changes - at least one major update is expected during the time the commission is sitting) | Application is able to import and work with a new meshblock pattern replacing the old one seamlessly including the possibility for new or changed meshblocks (requiring recalculation of populations, percentages of quota and projections for all current scenarios - see B4) | M |
 | F17 | Speed Optimisation for scenarios | Scenario opening speed needs to be as fast as possible. This can be achieved by: <ul><li>When looking up the same tables they don’t need to be closed and re-opened. Closing a scenario and opening another should involve re-categorisation of the assigned meshblocks for each electorate, not closing and re-opening the meshblock table </li><li>Changes to a scenario only need to involve assigned meshblocks.</li></ul> | Scenarios take minimal time to load | D |
 
 
@@ -67,13 +67,13 @@ Other interested parties:
 
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
-| NF1 | Electorate mapping | North Island, South Island and Maori electorate maps, as well as national GED electorate map | Electorate maps able to be produced | O |
-| NF2 | Mini-maps | Produce mini-maps output for Surveyor-General reports showing where the boundary was and where it's going to, for each change from previous electorates | Mini-maps output able to be produced | O |
-| NF3 | Splits/Nudges | Splitting and Nudging of electorate boundaries which will be performed by Statistics NZ at the request of the RC | Splits/Nudges are able to be exported as GIS files as per requirements of the RC and imported as complete meshblocks via a new meshblock pattern | M |
+| NF1 | Electorate mapping | North Island, South Island and Maori electorate maps, as well as national GED electorate map | Electorate maps able to be produced | M |
+| NF2 | Mini-maps | Produce mini-maps output for Surveyor-General reports showing where the boundary was and where it's going to, for each change from previous electorates | Mini-maps output able to be produced | M |
+| NF3 | Splits/Nudges | Splitting and Nudging of electorate boundaries which will be performed by Statistics NZ at the request of the RC | Splits/Nudges are able to be exported as GIS files as per requirements of the RC and imported as complete meshblocks via a new meshblock pattern | O |
 
 
 # Notes
-<li> Most of these things could be a function – button or screen within the app. Each needs to be documented in its own right.</li>
+<li> Many fot he requirements above could be a function within the application implemented by a button or similar user interface control. Each needs to be documented.</li>
 <li> Some functions here may require no development as they are built-in software functions, these will only need to be exposed to the user interface rather than built from scratch.</li>
 
 
@@ -81,7 +81,7 @@ Other interested parties:
 <li> The application and all produced mapping will use the current NZTM projection</li>
 <li> Development will be based on QGIS, version to be determined. It is envisioned that QGIS 3.0 will be most suitable for this project to reduce development time, this will depend on its release date</li>
 <li> The data used for development will be based on the data used for the previous RC cycle, and any new data required will be supplied by LINZ</li>
-<li> RC members will not attempt to perform splits/nudges themselves and their requests will be passed back to Stats NZ as per NF3</li>
+<li> RC members will be able to propose splits/nudges of meshblocks via the application, and their requests will be passed back to Statistics NZ as per NF3. Statistics NZ will perform the split/nudge</li>
 
 
 # Dependencies
