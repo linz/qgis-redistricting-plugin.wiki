@@ -16,7 +16,7 @@ Other interested parties:
 <li><b> MEP</b> - Maori Electoral Population, from Statistics NZ</li>
 <li><b> General Electorate</b> - an electorate of which the General population is known from adding up the GEP from the meshblocks within it. General Electorates do not overlap with each other but do overlap with Maori electorates. North Island and South Island General Electorates have slightly different population quotas and can be treated separately.</li>
 <li><b> Maori Electorate</b> - an electorate of which the Maori population is known from adding up the MEP from the meshblocks within it. Maori Electorates do not overlap with each other but do overlap with General electorates. Maori Electorates cover the whole of New Zealand and all have the same population quota.</li>
-<li><b> Quota</b> - The target population for an electorate.</li>
+<li><b> Quota</b> - The target population for an electorate. (North Island, South Island and Maori electorates have slightly different quotas due to the way quotas are calculated).</li>
 <li><b> Tolerance</b> - A variation above or below the quota for an electorate which is allowed for when generating electorate areas. This is defined as +/-5%.</li>
 <li><b> Projections</b> - the projected percentage variation of an electorate's projected population from the projected quota in 2020 and 2023. Provided by Statistics NZ.</li></ul>
 
