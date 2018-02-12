@@ -63,8 +63,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | F17 | Speed Optimisation for scenarios | Scenario opening speed needs to be as fast as possible. This can be achieved by: <ul><li>When looking up the same tables they don’t need to be closed and re-opened. Closing a scenario and opening another should involve re-categorisation of the assigned meshblocks for each electorate, not closing and re-opening the meshblock table </li><li>Changes to a scenario only need to involve assigned meshblocks.</li></ul> | Scenarios take minimal time to load | D |
 
 
-# Out of Scope of development contract
-- Map production for commission reports, templates, and other material:
+# Out of scope of development contract
 
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
@@ -74,7 +73,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 
 # Notes
-<li> Many fot he requirements above could be a function within the application implemented by a button or similar user interface control. Each needs to be documented.</li>
+<li> Many of the requirements above could be a function within the application implemented by a button or similar user interface control. Each needs to be documented.</li>
 <li> Some functions here may require no development as they are built-in software functions, these will only need to be exposed to the user interface rather than built from scratch.</li>
 
 
