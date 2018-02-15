@@ -75,6 +75,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 # Notes
 <li> Many of the requirements above could be a function within the application implemented by a button or similar user interface control. Each needs to be documented.</li>
 <li> Some functions here may require no development as they are built-in software functions, these will only need to be exposed to the user interface rather than built from scratch.</li>
+<li> The meshblock pattern will be 'frozen' during the time in which the commission is sitting, to ensure no splits/nudges are made by Statistics NZ on request from territorial authorities - this may however be updated during the development phase.
 
 
 # Assumptions
