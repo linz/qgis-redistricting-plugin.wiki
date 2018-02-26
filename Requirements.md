@@ -96,3 +96,19 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 <ul><b>HP</b> - High Priority requirement. The product is acceptable without it, but with constraints that may mean other requirements are not able to be met, and workarounds would need to be found.</ul>
 <ul><b>D</b> - Desirable requirement. Would enhance the product, but the product is not unacceptable if absent. Implement unless the cost is too high or the timeframe can not be met.</ul>
 <ul><b>O</b> - Optional requirement. Product functions that may or may not be worthwhile</ul>
+
+
+# Deliverables
+<li> Overall design document detailing how the application will be structured and the functionality it will have</li>
+<li> Functionality to perform electoral redistricting function (categorising meshblocks into electorates on the basis of populations and contextual information)</li>
+<li> Functions for requirements listed above:
+<li> Function to store scenarios and enable retrieval later for further work</li>
+<li> Function to recalculate populations of electorates based on the meshblocks within them</li>
+<li> Function to track requests for Splits and nudges</li>
+<li> Function to implement memory undo feature</li>
+<li> Function to log all operations performed with date/time/operator etc.</li>
+<li> Function to post data to the Stats NZ API and retrieve calculated results</li>
+<li> Function to track requests for Splits and nudges</li></li>
+<li> End to end testing and test plan completed</li>
+<li> Complete user documentation to provide usage instructions to users</li>
+<li> Complete technical documentation for the application and source code</li>
