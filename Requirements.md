@@ -101,14 +101,14 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 # Deliverables
 <li> Overall design document detailing how the application will be structured and the functionality it will have</li>
 <li> Functionality to perform electoral redistricting function (categorising meshblocks into electorates on the basis of populations and contextual information)</li>
-<li> Functions for requirements listed above:
-<li> Function to store scenarios and enable retrieval later for further work</li>
+<li> Functions for requirements listed above:</li>
+<ul><li> Function to store scenarios and enable retrieval later for further work</li>
 <li> Function to recalculate populations of electorates based on the meshblocks within them</li>
 <li> Function to track requests for Splits and nudges</li>
 <li> Function to implement memory undo feature</li>
 <li> Function to log all operations performed with date/time/operator etc.</li>
 <li> Function to post data to the Stats NZ API and retrieve calculated results</li>
-<li> Function to track requests for Splits and nudges</li></li>
+<li> Function to track requests for Splits and nudges</li></ul>
 <li> End to end testing and test plan completed</li>
 <li> Complete user documentation to provide usage instructions to users</li>
 <li> Complete technical documentation for the application and source code</li>
