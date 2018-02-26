@@ -100,9 +100,9 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 # Deliverables
 <li> Overall design document detailing how the application will be structured and the functionality it will have</li>
-<li> Functionality to perform electoral redistricting function (categorising meshblocks into electorates on the basis of populations and contextual information)</li>
 <li> Functions for requirements listed above:</li>
-<ul><li> Store scenarios and enable retrieval later for further work</li>
+<ul><li> Perform electoral redistricting function (categorising meshblocks into electorates on the basis of populations and contextual information)</li>
+<li> Store scenarios and enable retrieval later for further work</li>
 <li> Recalculate populations of electorates based on the meshblocks within them</li>
 <li> Track requests for Splits and nudges</li>
 <li> Implement memory undo feature</li>
