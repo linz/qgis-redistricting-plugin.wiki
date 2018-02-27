@@ -101,7 +101,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 ### Design documentation (2 weeks, 5-16 March 2018)
 
-| **#** | **Deliverable Name** | **Owner** | **Description** |
+| **#** | **Deliverable Name** | **Delivery responsibility** | **Description** |
 | --- | --- | --- | --- |
 | 1 | Database design document | LINZ / **North Road** | Detailed design containing model & architecture |
 | 2 | User Interface Design Document | LINZ / **North Road** | Detailed design containing workflow and implementation of individual functions, including API interaction |
@@ -109,25 +109,24 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 ### Functions for major mandatory requirements: (8 weeks, 2 per deliverable including sub-tasks, 19 March - 11 May)
 (Only major mandatory requirements specified here; other requirements are sub-tasks of these)
 
-| **#** | **Deliverable Name** | **Owner** | **Description** |
+| **#** | **Deliverable Name** | **Delivery responsibility** | **Description** |
 | --- | --- | --- | --- |
-| 3 | Electoral redistricting capability | **North Road** | Ability to perform the basic functions of electoral redistricting including re-categorisation of meshblocks as defined in the Requirements |
+| 3 | Electoral redistricting capability | **North Road** | Ability to perform the basic functions of electoral redistricting: <li>Categorisation of meshblocks into electorates</li><li>Population and projection recalculations</li> Re-calculate populations, percentages of difference from the quotas, and projections, on the basis of categorisations made during the process |
 | 4 | Scenario Management | **North Road** | Management of scenarios including ability to store and retrieve scenarios for later and continue work on them, and update each with latest meshblock populations |
 | 5 | API interaction & security | **North Road** | Ensuring the application utilises the Statistics NZ API to obtain the latest population calculations |
-| 6 | Population and Projection calculations (non-API) | **North Road** | Re-calculate populations, percentages of difference from the quotas, and projections, as defined in the requirements |
 
 ### Development Specifications: (2 weeks, 14-25 May)
 
-| **#** | **Deliverable Name** | **Owner** | **Description** |
+| **#** | **Deliverable Name** | **Delivery responsibility** | **Description** |
 | --- | --- | --- | --- |
-| 7 | Database Development Specification | **North Road** | Containing data flow diagrams and any database code (PL/SQL) required |
-| 8 | User Interface Development Specification | **North Road** | Unit-tested code and release documentation, functional specifications, design limitations |
+| 6 | Database Development Specification | **North Road** | Containing data flow diagrams and any database code (PL/SQL) required |
+| 7 | User Interface Development Specification | **North Road** | Unit-tested code and release documentation, functional specifications, design limitations |
 
 ### Other documentation required: (2 weeks, 28 May - 8 June)
 
-| **#** | **Deliverable Name** | **Owner** | **Description** |
+| **#** | **Deliverable Name** | **Delivery responsibility** | **Description** |
 | --- | --- | --- | --- |
-| 9 | Deployment documentation | **North Road** | How to deploy the application from scratch on a PC |
-| 10 | Test plan | LINZ / Greg Byrom | Includes test types, what to test, when, and remedial actions |
-| 11 | User documentation | **North Road** / LINZ | Manual for users describing how to use the application |
-| 12 | Project summary | LINZ / Greg Byrom | Summary of project development, testing and deployment, and any lessons learned from the process |
+| 8 | Deployment documentation | **North Road** | How to deploy the application from scratch on a PC |
+| 9 | Test plan | LINZ / **North Road** | Test types, what to test, when, and remedial actions. Includes testing during software development to ensure code works correctly |
+| 10 | User documentation | **North Road** / LINZ | Manual for users describing how to use the application |
+| 11 | Project summary | LINZ / Greg Byrom | Summary of project development, testing and deployment, and any lessons learned from the process |
