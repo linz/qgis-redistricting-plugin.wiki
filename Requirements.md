@@ -101,6 +101,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 | **Design documentation:** |
 | --- |
+
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
 | 1 | Database design document | LINZ / North Road | Detailed design containing model & architecture |
@@ -108,6 +109,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | 3 | Overall design diagram | North Road | Overall design detailing application workflow and API interaction etc |
 | **Functions for major mandatory requirements:** |
 | --- |
+
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
 | 4 | Perform electoral redistricting function | North Road | Ability to perform the basic functions of electoral redistricting including re-categorisation of meshblocks as defined in the Requirements |
@@ -116,12 +118,14 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | 7 | Population and Projection calculations (non-API) | North Road | Re-calculate populations, percentages of difference from the quotas, and projections, as defined in the requirements |
 | **Development Specifications:** |
 | --- |
+
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
 | 8 | Database Development Specification | North Road | Containing data flow diagrams and any database code required |
 | 9 | User Interface Development Specification | North Road | Unit-tested code and release documentation, functional specifications, limitations |
 | **Other documentation required:** |
 | --- |
+
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
 | 10 | Deployment documentation | North Road | How to deploy the application from scratch on a PC |
