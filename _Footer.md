@@ -1,1 +1,1 @@
-Copyright 2018 Crown copyright (c) Land Information New Zealand and the New Zealand Government. All rights reserved
+Copyright 2018 Crown copyright © Land Information New Zealand and the New Zealand Government. All rights reserved
