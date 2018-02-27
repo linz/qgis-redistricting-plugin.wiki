@@ -65,7 +65,6 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | F18 | Simplified user interface | Application should hide standard software functionality which is not required for the redistricting functions, but make this functionality available when a user selects an "Advanced" working mode | Users are able to perform all redistricting functions with a simplified user interface but are still able to perform other GIS functions within the application such as drawing splits/nudges etc. using Advanced mode | HP |
 
 # Out of scope of development contract
-
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
 | NF1 | Electorate mapping | North Island, South Island and Maori electorate maps, as well as national GED electorate map | Electorate maps able to be produced | M |
@@ -99,24 +98,22 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 
 # Deliverables
-<li> Overall design document detailing how the application will be structured</li>
-
-<li> Functions for major mandatory requirements listed above:</li>
-<ul><li> Perform electoral redistricting function</li>
-<li> Scenario Management</li>
-<li> API interaction & security</li>
-<li> Population recalculations</li></ul>
-
-<li> Functions for secondary mandatory requirements listed above:</li>
-<ul><li> Log all operations</li>
-<li> Contiguity and sense checks</li>
-<li> Dissolve meshblock boundaries</li></ul>
-
-<li> Functions for High Priority requirements listed above:</li>
-<ul><li> Tag offshore meshblocks</li>
-<li> Memory undo feature</li>
-<li> Track Split and Nudge requests</li></ul>
-
-<li> End to end testing and items in test plan completed</li>
-<li> Complete user documentation to provide usage instructions to users</li>
-<li> Complete technical documentation for the application and source code</li>
+| **#** | **Deliverable Name** | **Owner** | **Description** |
+| --- | --- | --- | --- |
+| | Design documentation: | | |
+| 1 | Database design document | North Road | Detailed design containing model & architecture |
+| 2 | User Interface Design Document | North Road | Detailed design containing workflow and proposals for individual requested functions |
+| 3 | Overall design diagram | North Road | Overall design (could be a single diagram) detailing API interaction with the application, etc |
+| | Functions for major mandatory requirements: | | |
+| 4 | Perform electoral redistricting function | North Road | Ability to perform the basic functions of electoral redistricting including re-categorisation of meshblocks as defined in the Requirements |
+| 5 | Scenario Management | North Road | Management of scenarios including ability to store and retrive scenarios for later and continue work on them, and update each with latest meshblock pattern |
+| 6 | API interaction & security | North Road | Ensuring the application utilises the Statistics NZ API to obtain the latest population recalculations |
+| 7 | Population and Projection calculations (non-API) | North Road | Re-calculate populations, percentages of difference from the quotas, and projections, as defined in the requirements |
+| | Development Specifications: | | |
+| 8 | Database Development Specification | North Road | Containing data flow diagrams and any database code required |
+| 9 | User Interface Development Specification | North Road | Unit-tested code and release documentation, functional specifications, limitations |
+| | Other documentation required | | |
+| 10 | Deployment documentation | North Road | How to deploy the application from scratch on a PC |
+| 11 | Test plan | LINZ / Greg Byrom | Includes test types, what to test, when, and remedial actions |
+| 12 | User documentation | North Road / LINZ | Manual for users describing how to use the application |
+| 13 | Project summary | North Road / LINZ | Summary of project development, testing and deployment, and any lessons learned from the process |
