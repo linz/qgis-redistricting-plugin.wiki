@@ -128,7 +128,6 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 | **Other documentation required:** |
 | --- |
-
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
 | 10 | Deployment documentation | North Road | How to deploy the application from scratch on a PC |
