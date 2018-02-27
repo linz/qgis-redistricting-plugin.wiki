@@ -106,7 +106,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | 1 | Database design document | LINZ / **North Road** | Detailed design containing model & architecture |
 | 2 | User Interface Design Document | LINZ / **North Road** | Detailed design containing workflow and implementation of individual functions, including API interaction |
 
-### Functions for major mandatory requirements: (8 weeks, 19 March - 11 May)
+### Functions for major mandatory requirements: (8 weeks, 2 per deliverable including sub-tasks, 19 March - 11 May)
 (Only major mandatory requirements specified here; other requirements are sub-tasks of these)
 
 | **#** | **Deliverable Name** | **Owner** | **Description** |
