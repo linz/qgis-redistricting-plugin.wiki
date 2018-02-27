@@ -99,38 +99,34 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 # Deliverables
 
-| **Design documentation:** |
-| --- |
+## Design documentation
 
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
 | 1 | Database design document | LINZ / North Road | Detailed design containing model & architecture |
-| 2 | User Interface Design Document | North Road | Detailed design containing workflow and proposals for individual requested functions |
-| 3 | Overall design diagram | North Road | Overall design detailing application workflow and API interaction etc |
+| 2 | User Interface Design Document | North Road | Detailed design containing workflow and implementation of individual functions, including API interaction |
 
-| **Functions for major mandatory requirements:** |
-| --- |
+## Functions for major mandatory requirements:
 
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
-| 4 | Perform electoral redistricting function | North Road | Ability to perform the basic functions of electoral redistricting including re-categorisation of meshblocks as defined in the Requirements |
-| 5 | Scenario Management | North Road | Management of scenarios including ability to store and retrive scenarios for later and continue work on them, and update each with latest meshblock pattern |
-| 6 | API interaction & security | North Road | Ensuring the application utilises the Statistics NZ API to obtain the latest population recalculations |
-| 7 | Population and Projection calculations (non-API) | North Road | Re-calculate populations, percentages of difference from the quotas, and projections, as defined in the requirements |
+| 3 | Electoral redistricting function | North Road | Ability to perform the basic functions of electoral redistricting including re-categorisation of meshblocks as defined in the Requirements |
+| 4 | Scenario Management | North Road | Management of scenarios including ability to store and retrieve scenarios for later and continue work on them, and update each with latest meshblock populations |
+| 5 | API interaction & security | North Road | Ensuring the application utilises the Statistics NZ API to obtain the latest population calculations |
+| 6 | Population and Projection calculations (non-API) | North Road | Re-calculate populations, percentages of difference from the quotas, and projections, as defined in the requirements |
 
-| **Development Specifications:** |
-| --- |
+## Development Specifications:
 
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
-| 8 | Database Development Specification | North Road | Containing data flow diagrams and any database code required |
-| 9 | User Interface Development Specification | North Road | Unit-tested code and release documentation, functional specifications, limitations |
+| 7 | Database Development Specification | North Road | Containing data flow diagrams and any database code (PL/SQL) required |
+| 8 | User Interface Development Specification | North Road | Unit-tested code and release documentation, functional specifications, design limitations |
 
-| **Other documentation required:** |
-| --- |
+## Other documentation required:
+
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
-| 10 | Deployment documentation | North Road | How to deploy the application from scratch on a PC |
-| 11 | Test plan | LINZ / Greg Byrom | Includes test types, what to test, when, and remedial actions |
-| 12 | User documentation | North Road / LINZ | Manual for users describing how to use the application |
-| 13 | Project summary | North Road / LINZ | Summary of project development, testing and deployment, and any lessons learned from the process |
+| 9 | Deployment documentation | North Road | How to deploy the application from scratch on a PC |
+| 10 | Test plan | LINZ / Greg Byrom | Includes test types, what to test, when, and remedial actions |
+| 11 | User documentation | North Road / LINZ | Manual for users describing how to use the application |
+| 12 | Project summary | LINZ / Greg Byrom | Summary of project development, testing and deployment, and any lessons learned from the process |
