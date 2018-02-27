@@ -36,7 +36,7 @@ Other interested parties:
 | B10 | Numbering of electorates | Electorates should be able to be numbered when a scenario is saved | Data can be entered to number electorates so that when a new electorate is created, the electorate numbers can be updated accordingly, and the new electorate named | M |
 | B11 | Testing | Testing is required as follows:<ul><li>Functional testing - that the application can perform basic redistricting functions</li><li>Performance testing - meeting user expectations</li><li>Security testing - ensure security of the data during transactions with Statistics NZ</li><li>User Acceptance Testing - ensure the users are able to use the application to perform all of their requirements | Testing built into the development phase and tests are considered a pass | M |
 | B12 | Log all operations | Application must store a log of all changes made to the Electorate ID column of the Meshblocks table, including: <ul><li>The scenario the operation applies to</li><li>Date/Time of the change</li><li>Name of the user performing the operation</li><li>What change was made i.e. From and To electorates</li></ul> | Application is able to track all operations performed and enables the user to review and undo (see F11) the operations as required | M |
-| B13 | Track split and nudge requests | Application must enable the storage of meshblocks that the RC wishes to split and/or nudge, and enable the operator to draw on-screen where the split/nudge needs to occur, so this information can be fed back to Statistics NZ via a GIS file. Performing the split/nudge is out of scope (See NF3). | Operator is able to draw requests for splits/nudges on-screen and save the results which will be sent to Statistics NZ by secure email | M |
+| B13 | Track split and nudge requests | Application must enable the storage of meshblocks that the RC wishes to split and/or nudge, and enable the operator to draw on-screen where the split/nudge needs to occur, so this information can be fed back to Statistics NZ via a GIS file. Performing the split/nudge is out of scope (See NF3). | Operator is able to draw requests for splits/nudges on-screen and save the results which will be sent to Statistics NZ by secure email | HP |
 | B14 | Offline working | Application must not depend on the API and must have the ability to work independently of network access | Can run without network access and perform all tasks except API interaction | M |
 | B15 | Multiple users at the same time | The application shall use a manual method to transfer data between multiple instances of the application on different computers. A single computer will be used as the "master" copy and scenarios created on other computers will be replicated to the master copy on a manual basis using scenario management (See B2). This will be managed by the users between them and will not require database locking. Scenarios that start from older scenarios but include newer changes than the current scenarios on the master computer will need to be managed by the users manually. This will be handled by copying the scenario files between computers | The application is able to be used on multiple computers and any changes made replicated across to all other computers running the application using manual file copying | M |
 
@@ -99,20 +99,23 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 
 # Deliverables
-<li> Overall design document detailing how the application will be structured and the functionality it will have</li>
-<li> Functions for mandatory requirements listed above:</li>
+<li> Overall design document detailing how the application will be structured</li>
+
+<li> Functions for major mandatory requirements listed above:</li>
 <ul><li> Perform electoral redistricting function</li>
 <li> Scenario Management</li>
-<li> Population recalculations</li>
-<li> Track requests for Splits and nudges</li>
-<li> Log all operations</li>
-<li> API Interaction</li>
+<li> API interaction & security</li>
+<li> Population recalculations</li></ul>
+
+<li> Functions for secondary mandatory requirements listed above:</li>
+<ul><li> Log all operations</li>
 <li> Contiguity and sense checks</li>
 <li> Dissolve meshblock boundaries</li></ul>
-<li> Functions for High Priority requirements listed above:</li>
-<ul><li> Ability to tag offshore meshblocks</li>
-<li> Implement memory undo feature</li></ul>
 
+<li> Functions for High Priority requirements listed above:</li>
+<ul><li> Tag offshore meshblocks</li>
+<li> Memory undo feature</li>
+<li> Track Split and Nudge requests</li></ul>
 
 <li> End to end testing and items in test plan completed</li>
 <li> Complete user documentation to provide usage instructions to users</li>
