@@ -107,6 +107,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | 1 | Database design document | LINZ / North Road | Detailed design containing model & architecture |
 | 2 | User Interface Design Document | North Road | Detailed design containing workflow and proposals for individual requested functions |
 | 3 | Overall design diagram | North Road | Overall design detailing application workflow and API interaction etc |
+
 | **Functions for major mandatory requirements:** |
 | --- |
 
@@ -116,6 +117,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | 5 | Scenario Management | North Road | Management of scenarios including ability to store and retrive scenarios for later and continue work on them, and update each with latest meshblock pattern |
 | 6 | API interaction & security | North Road | Ensuring the application utilises the Statistics NZ API to obtain the latest population recalculations |
 | 7 | Population and Projection calculations (non-API) | North Road | Re-calculate populations, percentages of difference from the quotas, and projections, as defined in the requirements |
+
 | **Development Specifications:** |
 | --- |
 
@@ -123,6 +125,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | --- | --- | --- | --- |
 | 8 | Database Development Specification | North Road | Containing data flow diagrams and any database code required |
 | 9 | User Interface Development Specification | North Road | Unit-tested code and release documentation, functional specifications, limitations |
+
 | **Other documentation required:** |
 | --- |
 
