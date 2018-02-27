@@ -107,6 +107,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | 2 | User Interface Design Document | LINZ / **North Road** | Detailed design containing workflow and implementation of individual functions, including API interaction |
 
 ### Functions for major mandatory requirements:
+(Only major mandatory requirements specified here; other requirements are sub-tasks of these)
 
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
