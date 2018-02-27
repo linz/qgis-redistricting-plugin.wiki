@@ -112,7 +112,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | **#** | **Deliverable Name** | **Delivery responsibility** | **Description** |
 | --- | --- | --- | --- |
 | 3 | Electoral redistricting capability | **North Road** | Ability to perform the basic functions of electoral redistricting: <li>Categorisation of meshblocks into electorates</li><li>Population and projection recalculations</li> Re-calculate populations, percentages of difference from the quotas, and projections, on the basis of categorisations made during the process, as per requirements above |
-| 4 | Build scenarios database | **North Road** | Management of scenarios including ability to store and retrieve scenarios for later and continue work on them, and update each with latest meshblock populations |
+| 4 | Scenarios database | **North Road** | Management of scenarios including ability to store and retrieve scenarios for later and continue work on them, and update each with latest meshblock populations |
 | 5 | API interaction & security | **North Road** | Ensuring the application utilises the Statistics NZ API to obtain the latest population calculations |
 
 ### Development Specifications: (2 weeks, 14-25 May)
