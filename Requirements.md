@@ -99,14 +99,14 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 # Deliverables
 
-### Design documentation
+### Design documentation (2 weeks, 5-16 March 2018)
 
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
 | 1 | Database design document | LINZ / **North Road** | Detailed design containing model & architecture |
 | 2 | User Interface Design Document | LINZ / **North Road** | Detailed design containing workflow and implementation of individual functions, including API interaction |
 
-### Functions for major mandatory requirements:
+### Functions for major mandatory requirements: (8 weeks, 19 March - 11 May)
 (Only major mandatory requirements specified here; other requirements are sub-tasks of these)
 
 | **#** | **Deliverable Name** | **Owner** | **Description** |
@@ -116,14 +116,14 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | 5 | API interaction & security | **North Road** | Ensuring the application utilises the Statistics NZ API to obtain the latest population calculations |
 | 6 | Population and Projection calculations (non-API) | **North Road** | Re-calculate populations, percentages of difference from the quotas, and projections, as defined in the requirements |
 
-### Development Specifications:
+### Development Specifications: (2 weeks, 14-25 May)
 
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
 | 7 | Database Development Specification | **North Road** | Containing data flow diagrams and any database code (PL/SQL) required |
 | 8 | User Interface Development Specification | **North Road** | Unit-tested code and release documentation, functional specifications, design limitations |
 
-### Other documentation required:
+### Other documentation required: (2 weeks, 28 May - 8 June)
 
 | **#** | **Deliverable Name** | **Owner** | **Description** |
 | --- | --- | --- | --- |
