@@ -45,8 +45,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 # Functional requirements
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
-| F1 | Re-categorise meshblock(s) from one electorate to another | Application must have the ability to recategorise meshblocks from one electorate to another (See B5). The method for doing this is to be determined based on simplicity and intuitiveness, but may consist of one or more of: <ul><li>Mouse click to select one or multiple meshblocks, re-categorise by dragging on the on-screen map window</li><li>Dragging the boundary between two electorates across one or multiple meshblocks to add and subtract those meshblocks from the electorates on either side of that boundary</li></ul>Recalculations must happen immediately at the completion of the operation | Meshblocks can be re-categorised in an efficient and simple to understand way, and populations re-calculated, using the mapping interface and/or attribute tables | M |
-| F2 | Multi-Window functionality | Application requires multiple map windows showing different map scales and different layers at the same time on the same screen | Able to see the effects of changes made in one window immediately in another in context | M |
+| F1 | Re-categorise meshblock(s) from one electorate to another | Application must have the ability to recategorise meshblocks from one electorate to another (See B5). The method for doing this is to be determined based on simplicity and intuitiveness, but may consist of one or more of: <ul><li>Mouse click to select one or multiple meshblocks, re-categorise by dragging on the on-screen map window</li><li>Dragging the boundary between two electorates across one or multiple meshblocks to add and subtract those meshblocks from the electorates on either side of that boundary</li></ul>Recalculations must happen immediately at the completion of the operation | Meshblocks can be re-categorised in an efficient and simple to understand way, and populations re-calculated, using the mapping interface and/or attribute tables | M<br/><br/><br/>O<br/><br/>HP<br/> |
 | F3 | API Interaction | Application passes scenario information for a specified scenario to the API developed by Statistics NZ as per the [2018 Census - Electoral API Interface Design Document](https://linzone/id:A2863965), and accepts recalculated electorate population and projection data from the API | Interaction with API endpoints working as expected | M |
 | F4 | Population and percentage display | When re-categorising meshblocks from one electorate to another, populations and percentages should be displayed on the affected electorates on the main map screen | Population/percentage of quota display on map, as well as the variation from the quota, works as expected | M |
 | F5 | Visualisation of meshblock categorisations | Application must have a way to tell visually which electorate a meshblock is in (this MAY be based on a standard colour scheme to be pre-determined, at this stage we envisage that colours will be fixed and unchangeable except for that of the electorate boundaries) and allow the user to change the symbols/colours of label text. | Can distinguish which meshblocks are in which electorates visually, e.g. by colour and clearly defined electorate boundaries | M |
@@ -64,12 +63,17 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | F17 | Speed Optimisation for scenarios | Scenario opening speed needs to be as fast as possible. This can be achieved by: <ul><li>When looking up the same tables they don’t need to be closed and re-opened. Closing a scenario and opening another should involve re-categorisation of the assigned meshblocks for each electorate, not closing and re-opening the meshblock table </li><li>Changes to a scenario only need to involve assigned meshblocks.</li></ul> | Scenarios take minimal time to load | D |
 | F18 | Simplified user interface | Application should hide standard software functionality which is not required for the redistricting functions, but make this functionality available when a user selects an "Advanced" working mode | Users are able to perform all redistricting functions with a simplified user interface but are still able to perform other GIS functions within the application such as drawing splits/nudges etc. using Advanced mode | HP |
 
-# Out of scope of development contract
+# Out of scope of development contract (Not to be done by application)
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
 | NF1 | Electorate mapping | North Island, South Island and Maori electorate maps, as well as national GED electorate map | Electorate maps able to be produced | M |
 | NF2 | Mini-maps | Produce mini-maps output for Surveyor-General reports showing where the boundary was and where it's going to, for each change from previous electorates | Mini-maps output able to be produced | M |
 | NF3 | Splits/Nudges | Splitting and Nudging of electorate boundaries which will be performed by Statistics NZ at the request of the RC | Splits/Nudges are able to be exported as GIS files as per requirements of the RC and imported as complete meshblocks via a new meshblock pattern | O |
+
+# Non-Functional Requirements
+| **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
+| --- | --- | --- | --- | --- |
+| F2 | Multi-Window functionality | Application requires multiple map windows showing different map scales and different layers at the same time on the same screen | Able to see the effects of changes made in one window immediately in another in context | M |
 
 
 # Notes
@@ -92,9 +96,9 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 # Prioritisation scale
 <ul><b>M</b> - Mandatory requirement. The product is not acceptable unless these requirements are satisfied</ul>
-<ul><b>HP</b> - High Priority requirement. The product is acceptable without it, but with constraints that may mean other requirements are not able to be met, and workarounds would need to be found.</ul>
-<ul><b>D</b> - Desirable requirement. Would enhance the product, but the product is not unacceptable if absent. Implement unless the cost is too high or the timeframe can not be met.</ul>
-<ul><b>O</b> - Optional requirement. Product functions that may or may not be worthwhile</ul>
+<ul><b>S</b> - High Priority requirement. The product is acceptable without it, but with constraints that may mean other requirements are not able to be met, and workarounds would need to be found.</ul>
+<ul><b>C</b> - Desirable requirement. Would enhance the product, but the product is not unacceptable if absent. Implement unless the cost is too high or the timeframe can not be met.</ul>
+<ul><b>W</b> - Optional requirement. Product functions that may or may not be worthwhile</ul>
 
 
 # Deliverables
