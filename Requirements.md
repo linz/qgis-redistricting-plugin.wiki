@@ -103,10 +103,11 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 
 # Deliverables
+(LINZ to review all deliverables before acceptance)
 
 ### Design documentation (2 weeks, 5-16 March 2018)
 
-| **#** | **Deliverable Name** | **Delivery responsibility** (lead responsibility first) | **Description** |
+| **#** | **Deliverable Name** | **Delivery lead responsibility / Delivery contributor** | **Description** |
 | --- | --- | --- | --- |
 | 1 | Database design document | **North Road** / LINZ | Detailed design containing model & architecture |
 | 2 | User Interface Design Document | **North Road** / LINZ | Detailed design containing workflow and implementation of individual functions, including API interaction |
@@ -129,7 +130,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 ### Other documentation required: (2 weeks, 28 May - 8 June)
 
-| **#** | **Deliverable Name** | **Delivery responsibility** (lead responsibility first) | **Description** |
+| **#** | **Deliverable Name** | **Delivery lead responsibility** / Delivery contributor | **Description** |
 | --- | --- | --- | --- |
 | 8 | Deployment documentation | **North Road** | How to deploy the application from scratch on a PC |
 | 9 | Test plan | LINZ / **North Road** | Test types, what to test, when, and remedial actions. Includes testing during software development to ensure code works correctly |
