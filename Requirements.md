@@ -95,21 +95,21 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 
 # Prioritisation scale - MoSCOW method (https://en.wikipedia.org/wiki/MoSCoW_method)
-<ul><b>M</b> - Mandatory requirement. The product is not acceptable unless these requirements are satisfied</ul>
-<ul><b>S</b> - High Priority requirement. The product is acceptable without it, but with constraints that may mean other requirements are not able to be met, and workarounds would need to be found.</ul>
-<ul><b>C</b> - Desirable requirement. Would enhance the product, but the product is not unacceptable if absent. Implement unless the cost is too high or the timeframe can not be met.</ul>
-<ul><b>O</b> - Optional requirement. Product functions that may or may not be worthwhile</ul>
-<ul><b>W</b> - Won't have (this time). Product functions that can be left to another development cycle or for later support to implement.</ul>
+<ul><b>M</b> - "Must have" - Mandatory requirement. The product is not acceptable unless these requirements are satisfied</ul>
+<ul><b>S</b> - "Should have" - High Priority requirement. The product is acceptable without it, but with constraints that may mean other requirements are not able to be met, and workarounds would need to be found.</ul>
+<ul><b>C</b> - "Could have" - Desirable requirement. Would enhance the product, but the product is not unacceptable if absent. Implement unless the cost is too high or the timeframe can not be met.</ul>
+<ul><b>O</b> - "Optional" requirement. Product functions that may or may not be worthwhile</ul>
+<ul><b>W</b> - "Won't have" (this time). Product functions that can be left to another development cycle or to be implemented in future support.</ul>
 
 
 # Deliverables
 
 ### Design documentation (2 weeks, 5-16 March 2018)
 
-| **#** | **Deliverable Name** | **Delivery responsibility** | **Description** |
+| **#** | **Deliverable Name** | **Delivery responsibility** (lead responsibility first) | **Description** |
 | --- | --- | --- | --- |
-| 1 | Database design document | LINZ / **North Road** | Detailed design containing model & architecture |
-| 2 | User Interface Design Document | LINZ / **North Road** | Detailed design containing workflow and implementation of individual functions, including API interaction |
+| 1 | Database design document | **North Road** / LINZ | Detailed design containing model & architecture |
+| 2 | User Interface Design Document **North Road** / LINZ | Detailed design containing workflow and implementation of individual functions, including API interaction |
 
 ### Functions for major mandatory requirements: (8 weeks, 2 per deliverable including sub-tasks, 19 March - 11 May)
 (Only major mandatory requirements specified here; other requirements are sub-tasks of these)
@@ -129,9 +129,9 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 
 ### Other documentation required: (2 weeks, 28 May - 8 June)
 
-| **#** | **Deliverable Name** | **Delivery responsibility** | **Description** |
+| **#** | **Deliverable Name** | **Delivery responsibility** (lead responsibility first) | **Description** |
 | --- | --- | --- | --- |
 | 8 | Deployment documentation | **North Road** | How to deploy the application from scratch on a PC |
 | 9 | Test plan | LINZ / **North Road** | Test types, what to test, when, and remedial actions. Includes testing during software development to ensure code works correctly |
 | 10 | User documentation | **North Road** / LINZ | Manual for users describing how to use the application |
-| 11 | Project summary | LINZ / Greg Byrom | Summary of project development, testing and deployment, and any lessons learned from the process |
+| 11 | Project summary | LINZ / **North Road** | Summary of project development, testing and deployment, and any lessons learned from the process |
