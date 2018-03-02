@@ -70,6 +70,7 @@ A scenario consists of: <ul><li>Table of all meshblocks, electorate scenario the
 | NF2 | Mini-maps | Produce mini-maps output for Surveyor-General reports showing where the boundary was and where it's going to, for each change from previous electorates | Mini-maps output able to be produced | M |
 | NF3 | Splits/Nudges | Splitting and Nudging of electorate boundaries which will be performed by Statistics NZ at the request of the RC | Splits/Nudges are able to be exported as GIS files as per requirements of the RC and imported as complete meshblocks via a new meshblock pattern | O |
 
+
 # Non-Functional Requirements
 | **#** | **Title** | **Description** | **Success Criteria** | **Priority** |
 | --- | --- | --- | --- | --- |
